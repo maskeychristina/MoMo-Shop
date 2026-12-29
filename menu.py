@@ -1,3 +1,3 @@
-print("MoMo - 150")
+print("MoMo - 160")
 print("Tea - 20")
 print("Chowmein - 120")
